@@ -1,0 +1,131 @@
+body{
+    margin:0;
+    padding:0;
+    text-align:center;
+    font-size: 20px;
+    background-image: url(../img/haikei.jpg);
+header{
+    background-color: #fff;
+    /* border-bottom: 1px solid #fff; */
+    text-align: center;
+    background-image: url(../img/haikei.jpg);
+}
+main{
+    padding-top: 30px;
+    /* border-bottom:1px solid #fff; */
+}
+footer{
+    background-color: #fff;
+    border-bottom:1px solid #ccc;
+    text-align: center;
+}
+p{
+    font-size:200%;
+    text-align: center;
+    /* border-bottom:1px solid #fff; */
+    height:200px;
+}
+
+h1{
+    height: 40px;
+}
+.choice ul{
+    padding: 0;
+    /* border-top: 1px solid #FFF; */
+    display:table;  /* 定義 */
+    table-layout: fixed;
+    width:100%;
+}
+.choice li{
+    text-align: center;
+    list-style-type:none;
+    /* border: 1px solid #FFF; */
+    background-color: #FFF;
+    display:table-cell;  /* 定義 */
+    cursor: pointer;
+    height: 200px;
+    background-image: url(../img/haikei.jpg);
+}
+.choice li:hover{
+    background: #0066CC;
+    color:#fff;
+}
+
+.choice img{
+    height: 300px;
+    width: 300px;
+     /* アニメーションの速度設定（0.3秒でふわっと変化） */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* 初期状態（影なし）
+    box-shadow: 0 0 0px rgba(0,0,0,0); */
+}
+
+.kekka img{
+    height: 300px;
+    width: 300px;
+     /* アニメーションの速度設定（0.3秒でふわっと変化） */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* 初期状態（影なし）
+    box-shadow: 0 0 0px rgba(0,0,0,0); */
+}
+
+
+.choice img:hover{
+      /* 8px 上に移動 */
+  transform: translateY(-16px);
+  /* 下に影をつけて浮き上がりを演出 */
+  /* box-shadow: 0 12px 20px rgba(0,0,0,0.3); */
+}
+
+.kekka ul{
+    padding: 0;
+    border-top: 1px solid #FFF;
+    display:table;  /* 定義 */
+    table-layout: fixed;
+    width:100%;
+}
+
+.kekka li{
+    text-align: center;
+    list-style-type:none;
+    border: 1px solid #FFF;
+    background-color: #FFF;
+    display:table-cell;  /* 定義 */
+    cursor: pointer;
+    height: 200px;
+    background-image: url(../img/haikei.jpg);
+}
+
+.kekka{
+  position: relative;
+  width: 300px;
+  margin: 0 auto;
+}
+
+#pc_hands img{
+  width: 300px;
+}
+
+#judgment{
+    display: none;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+
+  background: rgba(0,0,0,0.5);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+
+
+/* .kekka li:hover{
+    background: #0066CC;
+    color:#fff;
+} */
+}
